@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7e0d6"/>
+      <stop offset="100%" stop-color="#f7f4ee"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3cfbd"/>
+      <stop offset="100%" stop-color="#e6b29a"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b9ccef"/>
+      <stop offset="100%" stop-color="#6f94c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="960" fill="url(#bg)"/>
+  <rect x="0" y="750" width="720" height="210" fill="#ebe5db"/>
+  <ellipse cx="360" cy="890" rx="210" ry="38" fill="#d8d0c5"/>
+  <path d="M245 206c22-86 205-98 245 3 9 22 12 52 8 89-10 83-7 122 9 162H214c20-48 24-97 15-163-4-39 1-69 16-91Z" fill="#221816"/>
+  <path d="M232 454c31-67 84-107 128-113h4c45 6 100 49 128 113l35 97H197l35-97Z" fill="#f0bda6"/>
+  <path d="M361 332c81 0 146-65 146-145 0-96-69-160-146-160S215 91 215 187c0 80 65 145 146 145Z" fill="url(#skin)"/>
+  <path d="M275 164c22-19 53-28 86-28s64 9 86 28" fill="none" stroke="#3e2926" stroke-linecap="round" stroke-width="9"/>
+  <ellipse cx="307" cy="192" rx="18" ry="10" fill="#2d201f"/>
+  <ellipse cx="415" cy="192" rx="18" ry="10" fill="#2d201f"/>
+  <path d="M355 208c8 20 8 41 0 61" fill="none" stroke="#cd947d" stroke-linecap="round" stroke-width="8"/>
+  <path d="M316 257c15 15 75 15 90 0" fill="none" stroke="#9f4d52" stroke-linecap="round" stroke-width="10"/>
+  <path d="M214 460c36-39 87-65 146-65s110 26 146 65l66 253H148l66-253Z" fill="#6f8fbe"/>
+  <path d="M252 451c40 20 69 29 108 29s68-9 108-29v262H252V451Z" fill="url(#shirt)"/>
+  <path d="M252 451c31 29 62 42 108 44 45-2 77-15 108-44" fill="none" stroke="#d8e6ff" stroke-width="7"/>
+  <path d="M196 713c38-74 86-113 164-113s126 39 164 113" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="14"/>
+  <rect x="68" y="72" width="114" height="170" rx="18" fill="#d8cec0" opacity=".45"/>
+</svg>

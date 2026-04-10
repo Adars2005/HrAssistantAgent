@@ -1,0 +1,3 @@
+Jane Doe
+jane@example.com
+Built python voice AI systems, owned APIs, managed stakeholders, improved latency by 40 percent.

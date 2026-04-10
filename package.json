@@ -1,0 +1,14 @@
+{
+  "name": "hr-assistant-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "End-to-end AI HR screening orchestration demo",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "smoke": "node scripts/smoke-test.js",
+    "agent:demo": "node scripts/agent-demo.js",
+    "agent:conversation": "node scripts/conversation-demo.js"
+  }
+}

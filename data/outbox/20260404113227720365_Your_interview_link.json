@@ -1,0 +1,7 @@
+{
+  "from": "screening.bot@talentflow-mail.com",
+  "to": "adarshjangeeti@gmail.com",
+  "subject": "Your interview link",
+  "html_path": "data\\outbox\\20260404113227720365_Your_interview_link.html",
+  "sent_at": "2026-04-04T11:32:27.722320+00:00"
+}

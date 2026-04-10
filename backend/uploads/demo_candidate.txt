@@ -1,0 +1,4 @@
+Demo Candidate
+candidate@chiacon.local
++91 9000000000
+8 years experience building voice AI systems with python and node. Owned backend delivery, communication with stakeholders, and production APIs.
