@@ -1,7 +1,5 @@
 # HR Screening Agent
 
-Please find the demo url of the project here : https://drive.google.com/file/d/130cFZ_d4BC-SH07dF1a12q_dZYGp_S5n/view?usp=sharing
-
 This repository now contains the requested Python-first monorepo structure for an autonomous AI HR screening system.
 
 ## Current state
