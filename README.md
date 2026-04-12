@@ -1,5 +1,9 @@
 # HR Screening Agent
 
+
+Login page (use hr@chiacon.local / hr123)
+
+ 
 This repository now contains the requested Python-first monorepo structure for an autonomous AI HR screening system.
 
 ## Current state
